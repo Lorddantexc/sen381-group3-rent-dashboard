@@ -8,3 +8,5 @@ pip install -r requirements.txt
 python app.py
 
 open http://127.0.0.1:8050
+
+live link: https://sen381-group3-rent-dashboard.onrender.com/
