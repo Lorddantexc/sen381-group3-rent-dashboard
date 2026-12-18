@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sen381-group3-rent-dashboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server

@@ -1,0 +1,6 @@
+step_id,action,column,rows_affected,reason
+C2,Removed duplicate rows,all,0,Prevent duplicate responses from skewing results
+C4,"Clamped electricity_hours_per_day to [0, 24]",electricity_hours_per_day,0,Keep daily hours within a 24-hour day
+C5,"Calculated annual_rent_ngn (Yearly x1, Monthly x12)",annual_rent_ngn,6,Standardize rent payments onto an annual Naira scale
+C6_num_contributors,Imputed 5 missing values with median (2.0),num_contributors,5,Median resists skew from high/low values
+C6_personal_contribution_ngn,Imputed 5 missing values with median (210000.0),personal_contribution_ngn,5,Median resists skew from high/low values
